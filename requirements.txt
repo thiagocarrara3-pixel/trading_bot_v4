@@ -1,0 +1,9 @@
+alpaca-py
+pandas
+numpy
+river
+python-dotenv
+requests
+transformers
+torch
+scikit-learn
